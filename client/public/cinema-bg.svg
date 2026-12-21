@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" fill="none">
+  <rect width="420" height="420" fill="#090912" fill-opacity="0.25"/>
+  <!-- Film şeridi sol -->
+  <rect x="24" y="18" width="54" height="384" rx="8" stroke="#f43f5e" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="34" y="34" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="76" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="118" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="160" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="202" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="244" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="286" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="328" width="34" height="24" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <rect x="34" y="366" width="34" height="20" rx="4" fill="#f43f5e" fill-opacity="0.1"/>
+  <!-- Sinema makarası -->
+  <circle cx="255" cy="145" r="76" stroke="#f59e0b" stroke-opacity="0.14" stroke-width="2.5"/>
+  <circle cx="255" cy="145" r="22" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="255" cy="98" r="14" fill="#f59e0b" fill-opacity="0.09"/>
+  <circle cx="255" cy="192" r="14" fill="#f59e0b" fill-opacity="0.09"/>
+  <circle cx="208" cy="145" r="14" fill="#f59e0b" fill-opacity="0.09"/>
+  <circle cx="302" cy="145" r="14" fill="#f59e0b" fill-opacity="0.09"/>
+  <!-- Yıldızlar -->
+  <path d="M165 305L171 321L188 321L174 331L179 348L165 338L151 348L156 331L142 321L159 321L165 305Z" fill="#38bdf8" fill-opacity="0.12"/>
+  <path d="M335 280L339 292L352 292L341 299L345 312L335 304L325 312L329 299L318 292L331 292L335 280Z" fill="#f43f5e" fill-opacity="0.14"/>
+  <!-- Klaket çerçevesi -->
+  <rect x="235" y="295" width="130" height="84" rx="10" stroke="#a78bfa" stroke-opacity="0.15" stroke-width="2"/>
+  <line x1="235" y1="319" x2="365" y2="319" stroke="#a78bfa" stroke-opacity="0.15" stroke-width="2"/>
+</svg>

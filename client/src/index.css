@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #08080e;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 20% -10%, rgba(244, 63, 94, 0.16), transparent 60%),
+      radial-gradient(ellipse 60% 45% at 85% 5%, rgba(245, 158, 11, 0.11), transparent 55%),
+      radial-gradient(ellipse 70% 50% at 50% 105%, rgba(99, 102, 241, 0.12), transparent 60%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/[0.045] backdrop-blur-xl border border-white/10;
+  }
+
+  .glass-card {
+    background-color: rgba(16, 16, 28, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    @apply border border-white/15 shadow-2xl;
+  }
+}
+
+/* İnce özel kaydırma çubuğu */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 63, 94, 0.5);
+}
