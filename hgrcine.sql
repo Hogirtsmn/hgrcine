@@ -323,21 +323,7 @@ ALTER TABLE ONLY public.users ALTER COLUMN id SET DEFAULT nextval('public.users_
 -- Data for Name: auth_sessions; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
-INSERT INTO public.auth_sessions VALUES ('2dc5f5d57eb53d7d9c7f9c40824e451e81af64c277718c5d47a434b1ddf6ae43', 1, '2026-12-10 18:53:42.728603');
-INSERT INTO public.auth_sessions VALUES ('b07385fa9ba9536818eef95153552a719c614f2f647c5b5b1dd81a04210fdf2c', 1, '2026-12-10 22:30:53.689275');
-INSERT INTO public.auth_sessions VALUES ('8fed9190afadab5e9d70bace40c574ed0f261713d0f21de1c696eb3f7ffea2f4', 1, '2026-12-10 23:46:22.177746');
-INSERT INTO public.auth_sessions VALUES ('727a14025cb20cb7afc467a38e031f7b0ba940a918b62cdcc757a1f2fda71a66', 1, '2026-12-12 22:28:07.19544');
-INSERT INTO public.auth_sessions VALUES ('7af23ffb639ff71032b648907648a749ffb45d487427c5eec6f6c96adc811094', 1, '2026-12-12 22:28:12.814191');
-INSERT INTO public.auth_sessions VALUES ('f1ecc5af3cbf567868546b209c9273914a8f54f4a98a301c21cf90dcaba1ac72', 1, '2026-12-12 22:46:46.242316');
-INSERT INTO public.auth_sessions VALUES ('5fc7011e1fb5aefc8121aee5956c4bbe04c83a102b527bf1261e93fe5d213f8c', 1, '2026-12-12 23:35:54.614791');
-INSERT INTO public.auth_sessions VALUES ('d1d5df096c00cd0ee20e690919be71febb760f97357f363dbf967ad26fd38396', 1, '2026-12-12 23:46:42.237318');
-INSERT INTO public.auth_sessions VALUES ('5ffde7a34bc5fcf6f73360076b5d3a59616604020d76ab277d78297f95154802', 1, '2026-12-12 23:50:34.420715');
-INSERT INTO public.auth_sessions VALUES ('eb6d51e153e25a0ae328af4a0a1f35c70054435103123e95777de1fe51fd6f2f', 1, '2026-12-12 23:58:51.429244');
-INSERT INTO public.auth_sessions VALUES ('df21aeb654f3ab62d1f2946b3a0e381a53b24c414a2034d4f894cf0013911dc5', 1, '2026-12-13 18:37:00.108197');
-INSERT INTO public.auth_sessions VALUES ('7fbb99e9377b28cb7281ce7481fa0a28f674b5ab713595832b26434725ab104e', 1, '2026-12-14 02:30:01.163185');
-INSERT INTO public.auth_sessions VALUES ('9b6b8bc6e2d95a4e22bffbd93c09d742e3e9284eaad7099fb4920647d7445bd8', 1, '2026-12-14 02:49:42.631045');
-INSERT INTO public.auth_sessions VALUES ('0d97b66e68edf81428307c2764615460cf006f8baa2baa6aa3c9f5c7feaa402e', 1, '2026-12-20 00:42:27.575451');
-INSERT INTO public.auth_sessions VALUES ('ade8d2711fbd15d7e0af0035840092a28b3bb0dbf1e905655ceb34d0519adabb', 58, '2026-12-20 00:42:38.06385');
+-- (Oturum token kayıtları güvenlik nedeniyle başlangıç yedeğine dahil edilmemiştir.)
 
 
 --
